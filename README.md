@@ -25,6 +25,10 @@ I'm a solutions architect and enablement builder. I design the demos, proofs, an
 
 📌 **[poc-scorecard](https://github.com/aescalante84/poc-scorecard)**: should we start this POC or fix something first? Evidence-gated scoring with blockers and next actions. **[Try it live](https://aescalante84.github.io/poc-scorecard/).**
 
+## Tools I've built
+
+**Demo Studio:** interactive product demos built from live HTML captures of a web app. A Chrome extension captures the screens, a local editor adds guided tours and swaps out customer names, and each demo saves as one HTML file that plays offline.
+
 ## Also
 
 - **[integration-security-reference](https://github.com/aescalante84/integration-security-reference)**: integration discovery checklist, security questionnaire answer guide, and integration patterns.
